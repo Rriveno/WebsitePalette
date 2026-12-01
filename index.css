@@ -70,6 +70,8 @@ button {
     font-size: 3.5rem;
 }
 
+/* #home-palettes */
+
 .indPallet {
     border: 2px solid var(--borderColor);
     height: 9.6%;
@@ -83,6 +85,14 @@ button {
     max-width: 100%;
 }
 
+.palette-title {
+    font-size: 4rem;
+    justify-self: center;
+    color: var(--fontColor);
+    margin: 0;
+    /* margin-bottom: 1rem; */
+}
+
 .palette-text {
     justify-self: center;
     font-size: 1.5rem;
@@ -90,16 +100,13 @@ button {
 }
 
 #palette-one {
-    height: 50rem;
+    /* height: 50rem; */
+    margin-bottom: 4rem;
 }
 
 #one-color-one {
     background-color: #D8DCEC;
 }
-
-/* #one-color-one:hover {
-    min-width: 100%;
-} */
 
 #one-color-two {
     background-color: #C0C8E8;
@@ -135,6 +142,53 @@ button {
 
 #one-color-ten {
     background-color: #7347A2;
+}
+
+#two-color-one,
+#two-color-two,
+#two-color-three,
+#two-color-four {
+    color: white;
+}
+
+#two-color-one {
+    background-color: #590D22;
+}
+
+#two-color-two {
+    background-color: #800f2f;
+}
+
+#two-color-three {
+    background-color: #a4133c;
+}
+
+#two-color-four {
+    background-color: #c9184a;
+}
+
+#two-color-five {
+    background-color: #ff4d6d;
+}
+
+#two-color-six {
+    background-color: #ff758f;
+}
+
+#two-color-seven {
+    background-color: #ff8fa3;
+}
+
+#two-color-eight {
+    background-color: #ffb3c1;
+}
+
+#two-color-nine {
+    background-color: #ffccd5;
+}
+
+#two-color-ten {
+    background-color: #fff0f3;
 }
 
 @media (max-width: 1023px) {
@@ -189,4 +243,14 @@ button {
     .indPallet:hover p{
         opacity: 1;
     }
+
+    .indPallet:hover {
+        min-width: 45%;
+        max-width: 45%;
+    }
+
+    .palette-title {
+    font-size: 5rem;
+    justify-self: left;
+}
 }
