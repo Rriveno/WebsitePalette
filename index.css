@@ -90,6 +90,7 @@ button {
     justify-self: center;
     color: var(--fontColor);
     margin: 0;
+    transition: color 1s;
     /* margin-bottom: 1rem; */
 }
 

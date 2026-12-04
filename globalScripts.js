@@ -10,13 +10,13 @@ theme.addEventListener('click', themeToggle);
 function themeToggle() {
     let currentTheme = theme.innerHTML;
 
-    if(currentTheme == "Theme: Dark") {
-        theme.innerHTML = "Theme: Light";
+    if(currentTheme == "Dark Mode") {
+        theme.innerHTML = "Light Mode";
         document.documentElement.style.setProperty("--backgroundColor", "#efefef");
         document.documentElement.style.setProperty("--fontColor", "#534eb9");
         document.documentElement.style.setProperty("--borderColor", "#634bae");
     } else {
-        theme.innerHTML = "Theme: Dark";
+        theme.innerHTML = "Dark Mode";
         document.documentElement.style.setProperty("--backgroundColor", "#634bae");
         document.documentElement.style.setProperty("--fontColor", "#efefef");
         document.documentElement.style.setProperty("--borderColor", "#D8DCEC");
