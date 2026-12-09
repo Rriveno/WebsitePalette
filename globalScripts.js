@@ -14,11 +14,13 @@ function themeToggle() {
         theme.innerHTML = "Light Mode";
         document.documentElement.style.setProperty("--backgroundColor", "#efefef");
         document.documentElement.style.setProperty("--fontColor", "#534eb9");
+        document.documentElement.style.setProperty("--fontColorVarient", "#807aeb");
         document.documentElement.style.setProperty("--borderColor", "#634bae");
     } else {
         theme.innerHTML = "Dark Mode";
         document.documentElement.style.setProperty("--backgroundColor", "#634bae");
         document.documentElement.style.setProperty("--fontColor", "#efefef");
+        document.documentElement.style.setProperty("--fontColorVarient", "#c1bfe9");
         document.documentElement.style.setProperty("--borderColor", "#D8DCEC");
     }
 }

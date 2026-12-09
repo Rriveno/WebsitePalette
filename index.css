@@ -70,7 +70,14 @@ button {
     font-size: 3.5rem;
 }
 
-/* #home-palettes */
+#home-and-title {
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+#home-palettes {
+    width: 100%;
+}
 
 .indPallet {
     border: 2px solid var(--borderColor);
@@ -78,6 +85,7 @@ button {
     justify-content: center;
     min-width: 100%;
     max-width: 100%;
+    justify-self: center;
 }
 
 .indPallet:hover {
@@ -91,7 +99,6 @@ button {
     color: var(--fontColor);
     margin: 0;
     transition: color 1s;
-    /* margin-bottom: 1rem; */
 }
 
 .palette-text {
@@ -103,6 +110,7 @@ button {
 #palette-one {
     /* height: 50rem; */
     margin-bottom: 4rem;
+    justify-content: center;
 }
 
 #one-color-one {
@@ -192,6 +200,31 @@ button {
     background-color: #fff0f3;
 }
 
+#aside-main {
+    width: 100%;
+    border:2px solid var(--borderColor);
+    border-right: 0px;
+    border-left: 0px;
+    transition: border 1s;
+}
+
+.aside-title-one {
+    font-size: 4rem;
+    color: var(--fontColor);
+    text-align: center;
+    margin: 1px;
+    transition: 1s;
+}
+
+.aside-title-two {
+    font-size: 4.5rem;
+    color: var(--fontColorVarient);
+    text-align: center;
+    margin: 1px;
+    margin-bottom: 10px;
+    transition: color 1s;
+}
+
 @media (max-width: 1023px) {
     .indPallet {
         transition: border 1s ease-in-out;
@@ -226,19 +259,27 @@ button {
         width: 25%;
     }
 
+    #home-and-title {
+        flex-direction: row;
+    }
+
     .top-title {
         font-size: 4rem;
     }
 
+    #home-palettes {
+        width: 50%;
+    }
+
     .indPallet {
-        transition: min-width 0.8s ease-in-out, max-width 0.8s ease-in-out, border 1s ease-in-out;
-        min-width: 20%;
-        max-width: 20%;
+        transition: min-width 0.2s ease-in-out, max-width 0.2s ease-in-out, border 1s ease-in-out;
+        min-width: 40%;
+        max-width: 40%;
     }
 
     .indPallet p{
         opacity: 0;
-        transition: opacity 0.8s ease-in-out;
+        transition: opacity 0.2s ease-in-out;
     }
 
     .indPallet:hover p{
@@ -246,12 +287,26 @@ button {
     }
 
     .indPallet:hover {
-        min-width: 45%;
-        max-width: 45%;
+        min-width: 99%;
+        max-width: 99%;
     }
 
     .palette-title {
-    font-size: 5rem;
-    justify-self: left;
-}
+        font-size: 5rem;
+    }
+
+    #aside-main {
+        width: 50%;
+        border: var(--borderColor) 2px solid;
+        border-radius: 10px;
+    }
+
+    .aside-title-one {
+        font-size: 6rem;
+    }
+
+    .aside-title-two {
+        font-size: 6.5rem;
+    }
+
 }

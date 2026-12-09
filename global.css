@@ -11,10 +11,13 @@
 
     /* --fontColorLight: #637bd9ff;
     --FontColorDark: #92a2e0ff; */
+
+    
     
     --borderColor: #7347a2;
     --backgroundColor: #efefef;
     --fontColor: #534eb9;
+    --fontColorVarient: #807aeb;
     --headerColor: #634bae;
     --bodyBackground: #d8dcec;
 }
